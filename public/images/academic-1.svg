@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#EAECE7"/>
+  <!-- Architectural grid -->
+  <g stroke="#CBD1C4" stroke-width="1">
+    <path d="M160 0v1000M320 0v1000M480 0v1000M640 0v1000M800 0v1000M960 0v1000M1120 0v1000M1280 0v1000M1440 0v1000"/>
+    <path d="M0 160h1600M0 320h1600M0 480h1600M0 640h1600M0 800h1600"/>
+  </g>
+  <!-- Tall minimalist library colonnade motif -->
+  <rect x="110" y="110" width="1380" height="780" fill="#1C2B14"/>
+  <g fill="#25381B">
+    <rect x="160" y="110" width="110" height="780"/>
+    <rect x="330" y="110" width="110" height="780"/>
+    <rect x="1160" y="110" width="110" height="780"/>
+    <rect x="1330" y="110" width="110" height="780"/>
+  </g>
+  <!-- Central research index block -->
+  <rect x="490" y="180" width="620" height="640" fill="#F4F7EF"/>
+  <rect x="490" y="180" width="620" height="14" fill="#A9F868"/>
+  <text x="546" y="256" fill="#1C2B14" font-family="monospace" font-size="20" letter-spacing="3" font-weight="700">RESEARCH INDEX</text>
+  <line x1="546" y1="286" x2="1054" y2="286" stroke="#1C2B14" stroke-width="2"/>
+  <g font-family="monospace" font-size="19" fill="#1C2B14">
+    <text x="546" y="360" font-weight="700">01</text><text x="610" y="360">Operations Case Studies</text>
+    <line x1="546" y1="396" x2="1054" y2="396" stroke="#CFD8C7" stroke-width="1"/>
+    <text x="546" y="458" font-weight="700">02</text><text x="610" y="458">Applied Process Audits</text>
+    <line x1="546" y1="494" x2="1054" y2="494" stroke="#CFD8C7" stroke-width="1"/>
+    <text x="546" y="556" font-weight="700">03</text><text x="610" y="556">Capstone Deliverables</text>
+    <line x1="546" y1="592" x2="1054" y2="592" stroke="#CFD8C7" stroke-width="1"/>
+    <text x="546" y="654" font-weight="700">04</text><text x="610" y="654">Collaborative Briefs</text>
+  </g>
+  <rect x="546" y="718" width="240" height="46" fill="#A9F868"/>
+  <text x="666" y="748" fill="#111111" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="2">EDITABLE DOSSIER</text>
+</svg>

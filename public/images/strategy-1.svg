@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#180D07"/>
+  <g stroke="#3A2013" stroke-width="1">
+    <path d="M160 0v1000M320 0v1000M480 0v1000M640 0v1000M800 0v1000M960 0v1000M1120 0v1000M1280 0v1000M1440 0v1000"/>
+    <path d="M0 160h1600M0 320h1600M0 480h1600M0 640h1600M0 800h1600"/>
+  </g>
+  <text x="120" y="138" fill="#FE5B02" font-family="monospace" font-size="22" letter-spacing="4">OPERATIONS STRATEGY / CAPACITY &amp; TRADE-OFF MODEL</text>
+  <text x="1480" y="138" fill="#9E6548" font-family="monospace" font-size="18" text-anchor="end">PLATE 01</text>
+  <line x1="120" y1="168" x2="1480" y2="168" stroke="#FE5B02" stroke-width="1.5" stroke-opacity="0.5"/>
+  <!-- Abstract data bars (non-fabricated structural framework) -->
+  <g>
+    <rect x="120" y="540" width="90" height="260" fill="#3B1D0D"/>
+    <rect x="240" y="450" width="90" height="350" fill="#59280F"/>
+    <rect x="360" y="370" width="90" height="430" fill="#8C3A0E"/>
+    <rect x="480" y="290" width="90" height="510" fill="#C94B06"/>
+    <rect x="600" y="240" width="90" height="560" fill="#FE5B02"/>
+    <rect x="720" y="330" width="90" height="470" fill="#8C3A0E"/>
+    <rect x="840" y="420" width="90" height="380" fill="#59280F"/>
+  </g>
+  <!-- Trend polyline -->
+  <polyline points="165,520 285,430 405,350 525,270 645,220 765,305 885,395" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+  <g fill="#FE5B02" stroke="#FFFFFF" stroke-width="2">
+    <circle cx="165" cy="520" r="8"/><circle cx="285" cy="430" r="8"/><circle cx="405" cy="350" r="8"/>
+    <circle cx="525" cy="270" r="8"/><circle cx="645" cy="220" r="10"/><circle cx="765" cy="305" r="8"/>
+    <circle cx="885" cy="395" r="8"/>
+  </g>
+  <!-- Decision quadrant panel -->
+  <rect x="1030" y="236" width="450" height="564" fill="#231209" stroke="#FE5B02" stroke-width="1.5"/>
+  <line x1="1255" y1="276" x2="1255" y2="760" stroke="#5A2F18" stroke-width="1.5"/>
+  <line x1="1070" y1="518" x2="1440" y2="518" stroke="#5A2F18" stroke-width="1.5"/>
+  <text x="1162" y="388" fill="#B5856B" font-family="monospace" font-size="16" text-anchor="middle">QUICK</text>
+  <text x="1162" y="412" fill="#B5856B" font-family="monospace" font-size="16" text-anchor="middle">WINS</text>
+  <text x="1348" y="388" fill="#FE5B02" font-family="monospace" font-size="16" text-anchor="middle" font-weight="700">HIGH</text>
+  <text x="1348" y="412" fill="#FE5B02" font-family="monospace" font-size="16" text-anchor="middle" font-weight="700">IMPACT</text>
+  <text x="1162" y="646" fill="#785441" font-family="monospace" font-size="15" text-anchor="middle">MONITOR</text>
+  <text x="1348" y="646" fill="#D4A48A" font-family="monospace" font-size="15" text-anchor="middle">STRATEGIC</text>
+  <circle cx="1352" cy="348" r="18" fill="#FE5B02"/>
+  <circle cx="1160" cy="356" r="12" fill="#FFFFFF"/>
+  <circle cx="1320" cy="600" r="12" fill="#8C3A0E"/>
+  <text x="120" y="886" fill="#B5856B" font-family="monospace" font-size="18" letter-spacing="3">KPI FRAMEWORKS  /  SCENARIO MODELLING  /  DECISION SUPPORT</text>
+</svg>

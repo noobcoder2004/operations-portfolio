@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#F2F4EA"/>
+  <rect x="88" y="88" width="1424" height="824" fill="#FFFFFF" stroke="#292E10" stroke-width="2"/>
+  <rect x="88" y="88" width="1424" height="84" fill="#313612"/>
+  <text x="140" y="139" fill="#CEEA15" font-family="monospace" font-size="20" letter-spacing="4">STUDENT INDUCTION PROGRAMME / PRODUCTION</text>
+  <text x="1460" y="139" fill="#FFFFFF" font-family="monospace" font-size="18" text-anchor="end">PLATE 02</text>
+  <g>
+    <rect x="140" y="248" width="400" height="390" fill="#F5F7EC" stroke="#313612" stroke-width="1.5"/>
+    <text x="176" y="316" fill="#313612" font-family="monospace" font-size="20" font-weight="700">DAY 01</text>
+    <text x="176" y="376" fill="#4E5528" font-family="monospace" font-size="18">Onboarding &amp; venue</text>
+    <text x="176" y="408" fill="#4E5528" font-family="monospace" font-size="18">coordination</text>
+
+    <rect x="600" y="248" width="400" height="390" fill="#CEEA15" stroke="#313612" stroke-width="1.5"/>
+    <text x="636" y="316" fill="#1F2409" font-family="monospace" font-size="20" font-weight="700">DAY 02</text>
+    <text x="636" y="376" fill="#1F2409" font-family="monospace" font-size="18">Participant movement</text>
+    <text x="636" y="408" fill="#1F2409" font-family="monospace" font-size="18">&amp; session logistics</text>
+
+    <rect x="1060" y="248" width="400" height="390" fill="#F5F7EC" stroke="#313612" stroke-width="1.5"/>
+    <text x="1096" y="316" fill="#313612" font-family="monospace" font-size="20" font-weight="700">DAY 03</text>
+    <text x="1096" y="376" fill="#4E5528" font-family="monospace" font-size="18">Volunteer collaboration</text>
+    <text x="1096" y="408" fill="#4E5528" font-family="monospace" font-size="18">&amp; closeout support</text>
+  </g>
+  <rect x="140" y="720" width="1320" height="106" fill="#F5F7EC" stroke="#313612" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="800" y="781" fill="#313612" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="3">[EVENT PHOTO PLACEHOLDER 02 — REPLACE IN portfolioData.ts]</text>
+</svg>

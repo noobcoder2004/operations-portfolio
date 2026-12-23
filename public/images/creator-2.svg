@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#160C06"/>
+  <rect x="96" y="96" width="1408" height="808" fill="#211209" stroke="#FE5B02" stroke-width="1.5" stroke-opacity="0.5"/>
+  <text x="144" y="176" fill="#FE5B02" font-family="monospace" font-size="22" letter-spacing="4">CREATIVE &amp; MEDIA TOOLKIT</text>
+  <line x1="144" y1="210" x2="1456" y2="210" stroke="#4D2612" stroke-width="1.5"/>
+  <g font-family="monospace" font-size="24" fill="#FFFFFF">
+    <text x="144" y="320">Canva</text>
+    <text x="640" y="320">Video Editing</text>
+    <text x="1100" y="320">Audio Editing</text>
+    <text x="144" y="420">PowerPoint</text>
+    <text x="640" y="420">Content Creation</text>
+    <text x="1100" y="420">Public Speaking</text>
+  </g>
+  <text x="144" y="556" fill="#D4AA92" font-family="monospace" font-size="20">Focused on clear storytelling and building an engaged online audience.</text>
+  <rect x="144" y="720" width="1312" height="106" fill="#120904" stroke="#FE5B02" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="800" y="781" fill="#E8C2AD" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="3">[MEDIA PLACEHOLDER 02 — REPLACE IN portfolioData.ts]</text>
+</svg>

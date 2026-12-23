@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#0D0806"/>
+  <!-- Strategic network flow lines -->
+  <g stroke="#FE5B02" stroke-opacity="0.32" stroke-width="2">
+    <path d="M0 780 C400 780, 480 280, 900 280 S1300 620, 1600 500"/>
+    <path d="M0 640 C380 640, 560 440, 880 440 S1280 240, 1600 280"/>
+    <path d="M0 440 C320 440, 500 680, 860 680 S1320 440, 1600 680"/>
+    <path d="M0 240 C420 240, 620 560, 1020 560 S1360 760, 1600 760"/>
+  </g>
+  <g stroke="#FE5B02" stroke-width="1" stroke-opacity="0.55">
+    <path d="M0 780 C400 780, 480 280, 900 280 S1300 620, 1600 500" stroke-dasharray="10 10"/>
+  </g>
+  <!-- Highlight nodes -->
+  <g>
+    <circle cx="320" cy="480" r="14" fill="#FE5B02"/>
+    <circle cx="320" cy="480" r="34" stroke="#FE5B02" stroke-width="1.5" stroke-opacity="0.6"/>
+    <circle cx="880" cy="440" r="22" fill="#FE5B02"/>
+    <circle cx="880" cy="440" r="54" stroke="#FE5B02" stroke-width="2" stroke-opacity="0.45"/>
+    <circle cx="880" cy="440" r="96" stroke="#FE5B02" stroke-width="1" stroke-dasharray="5 7" stroke-opacity="0.4"/>
+    <circle cx="1280" cy="300" r="14" fill="#FFFFFF"/>
+    <circle cx="1020" cy="560" r="12" fill="#FE5B02"/>
+    <circle cx="520" cy="672" r="12" fill="#FFFFFF"/>
+  </g>
+  <!-- Label blocks -->
+  <g font-family="monospace" font-size="16" fill="#FFFFFF">
+    <rect x="220" y="388" width="200" height="44" fill="#1C1009" stroke="#FE5B02" stroke-width="1"/>
+    <text x="320" y="416" text-anchor="middle" letter-spacing="2">INPUTS</text>
+
+    <rect x="760" y="294" width="240" height="48" fill="#FE5B02"/>
+    <text x="880" y="324" text-anchor="middle" fill="#111111" font-weight="700" letter-spacing="2">CORE SYSTEM</text>
+
+    <rect x="1180" y="212" width="200" height="44" fill="#1C1009" stroke="#FFFFFF" stroke-width="1"/>
+    <text x="1280" y="240" text-anchor="middle" letter-spacing="2">OUTCOME</text>
+  </g>
+  <text x="112" y="906" fill="#FE5B02" font-family="monospace" font-size="18" letter-spacing="4">SYSTEMS INTERDEPENDENCY &amp; OPERATIONAL FLOW</text>
+  <text x="1488" y="906" fill="#9E6548" font-family="monospace" font-size="18" text-anchor="end">PLATE 02</text>
+</svg>

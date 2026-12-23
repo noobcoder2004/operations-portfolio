@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#EBF0F7"/>
+  <rect x="88" y="88" width="1424" height="824" fill="#FFFFFF" stroke="#071D42" stroke-width="2"/>
+  <rect x="88" y="88" width="1424" height="84" fill="#071D42"/>
+  <text x="140" y="139" fill="#BDC8DE" font-family="monospace" font-size="20" letter-spacing="4">SELECTION OPERATIONS WORKFLOW</text>
+  <text x="1460" y="139" fill="#FFFFFF" font-family="monospace" font-size="18" text-anchor="end">PLATE 02</text>
+  <g font-family="monospace" font-size="20">
+    <rect x="140" y="290" width="290" height="150" fill="#071D42"/>
+    <text x="285" y="356" fill="#BDC8DE" text-anchor="middle" font-size="16">01</text>
+    <text x="285" y="394" fill="#FFFFFF" text-anchor="middle" font-weight="700">LEAD TRACKING</text>
+    <path d="M430 365 H480" stroke="#071D42" stroke-width="3"/>
+
+    <rect x="480" y="290" width="290" height="150" fill="#17386E"/>
+    <text x="625" y="356" fill="#BDC8DE" text-anchor="middle" font-size="16">02</text>
+    <text x="625" y="394" fill="#FFFFFF" text-anchor="middle" font-weight="700">COMMS &amp; OUTREACH</text>
+    <path d="M770 365 H820" stroke="#071D42" stroke-width="3"/>
+
+    <rect x="820" y="290" width="290" height="150" fill="#BDC8DE"/>
+    <text x="965" y="356" fill="#071D42" text-anchor="middle" font-size="16">03</text>
+    <text x="965" y="394" fill="#071D42" text-anchor="middle" font-weight="700">SLOT SCHEDULING</text>
+    <path d="M1110 365 H1160" stroke="#071D42" stroke-width="3"/>
+
+    <rect x="1160" y="290" width="300" height="150" fill="#071D42"/>
+    <text x="1310" y="356" fill="#BDC8DE" text-anchor="middle" font-size="16">04</text>
+    <text x="1310" y="394" fill="#FFFFFF" text-anchor="middle" font-weight="700">FOLLOW-UPS</text>
+  </g>
+  <text x="140" y="544" fill="#071D42" font-family="monospace" font-size="22">Supporting an organised selection cycle for 250+ candidates.</text>
+  <rect x="140" y="720" width="1320" height="106" fill="#F2F5FA" stroke="#071D42" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="800" y="781" fill="#071D42" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="3">[PROJECT VISUAL PLACEHOLDER 02 — REPLACE IN portfolioData.ts]</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#071D42"/>
+  <!-- Deep navy architectural grid -->
+  <g stroke="#1A3A70" stroke-width="1">
+    <path d="M160 0v1000M320 0v1000M480 0v1000M640 0v1000M800 0v1000M960 0v1000M1120 0v1000M1280 0v1000M1440 0v1000"/>
+    <path d="M0 160h1600M0 320h1600M0 480h1600M0 640h1600M0 800h1600"/>
+  </g>
+  <!-- Org / RACI coordination nodes -->
+  <g stroke="#BDC8DE" stroke-width="2" stroke-opacity="0.45">
+    <line x1="800" y1="220" x2="360" y2="500"/>
+    <line x1="800" y1="220" x2="650" y2="500"/>
+    <line x1="800" y1="220" x2="950" y2="500"/>
+    <line x1="800" y1="220" x2="1240" y2="500"/>
+    <line x1="360" y1="500" x2="505" y2="740"/>
+    <line x1="650" y1="500" x2="505" y2="740"/>
+    <line x1="950" y1="500" x2="1095" y2="740"/>
+    <line x1="1240" y1="500" x2="1095" y2="740"/>
+    <path d="M360 500 H1240" stroke-dasharray="6 8"/>
+  </g>
+  <!-- Central lead node -->
+  <rect x="610" y="160" width="380" height="120" fill="#BDC8DE"/>
+  <text x="800" y="212" fill="#071D42" font-family="monospace" font-size="18" font-weight="700" text-anchor="middle" letter-spacing="3">OPERATIONS LEAD</text>
+  <text x="800" y="248" fill="#1A3A70" font-family="monospace" font-size="15" text-anchor="middle">Alignment · Ownership · Decisions</text>
+  <!-- Functional squad nodes -->
+  <g>
+    <rect x="230" y="450" width="260" height="100" fill="#0D2B5C" stroke="#BDC8DE" stroke-width="2"/>
+    <text x="360" y="496" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">LOGISTICS</text>
+    <text x="360" y="524" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Site &amp; Resources</text>
+
+    <rect x="520" y="450" width="260" height="100" fill="#0D2B5C" stroke="#BDC8DE" stroke-width="2"/>
+    <text x="650" y="496" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">PROGRAM</text>
+    <text x="650" y="524" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Run-of-Show</text>
+
+    <rect x="820" y="450" width="260" height="100" fill="#0D2B5C" stroke="#BDC8DE" stroke-width="2"/>
+    <text x="950" y="496" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">PARTNERS</text>
+    <text x="950" y="524" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Stakeholders</text>
+
+    <rect x="1110" y="450" width="260" height="100" fill="#0D2B5C" stroke="#BDC8DE" stroke-width="2"/>
+    <text x="1240" y="496" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">COMMS</text>
+    <text x="1240" y="524" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Briefings</text>
+  </g>
+  <!-- Integration layer -->
+  <rect x="330" y="690" width="350" height="96" fill="#12346C" stroke="#7E97C2" stroke-width="1.5"/>
+  <text x="505" y="734" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">ON-SITE EXECUTION</text>
+  <text x="505" y="762" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Handoffs · Live Escalation</text>
+
+  <rect x="920" y="690" width="350" height="96" fill="#12346C" stroke="#7E97C2" stroke-width="1.5"/>
+  <text x="1095" y="734" fill="#FFFFFF" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">REPORTING &amp; DEBRIEF</text>
+  <text x="1095" y="762" fill="#BDC8DE" font-family="monospace" font-size="14" text-anchor="middle">Retrospectives · Playbooks</text>
+
+  <text x="160" y="908" fill="#BDC8DE" font-family="monospace" font-size="18" letter-spacing="4">CROSS-FUNCTIONAL COORDINATION ARCHITECTURE</text>
+</svg>

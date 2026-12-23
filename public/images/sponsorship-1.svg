@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg-sp1" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E0E04"/>
+      <stop offset="0.6" stop-color="#2D1305"/>
+      <stop offset="1" stop-color="#0E0704"/>
+    </linearGradient>
+    <linearGradient id="glow-sp1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4682B" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#F4682B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg-sp1)"/>
+  <ellipse cx="1220" cy="260" rx="580" ry="420" fill="url(#glow-sp1)"/>
+  <!-- Perspective atrium lines -->
+  <g stroke="#F4682B" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M0 780 L800 320 L1600 780"/>
+    <path d="M0 640 L800 320 L1600 640"/>
+    <path d="M0 500 L800 320 L1600 500"/>
+    <path d="M0 320 H1600"/>
+    <path d="M200 0 L800 320 L1400 0"/>
+    <path d="M500 0 L800 320 L1100 0"/>
+    <line x1="800" y1="0" x2="800" y2="1000"/>
+  </g>
+  <!-- Tiered partnership architecture -->
+  <g>
+    <rect x="140" y="180" width="380" height="640" fill="#170B04" fill-opacity="0.88" stroke="#F4682B" stroke-width="2"/>
+    <rect x="140" y="180" width="380" height="10" fill="#F4682B"/>
+    <text x="180" y="256" fill="#F4682B" font-family="monospace" font-size="22" letter-spacing="3">TIER 01 / TITLE</text>
+    <text x="180" y="346" fill="#FFFFFF" font-family="sans-serif" font-size="76" font-weight="800">PRIMARY</text>
+    <text x="180" y="422" fill="#FFFFFF" font-family="sans-serif" font-size="76" font-weight="800">PARTNER</text>
+    <line x1="180" y1="472" x2="480" y2="472" stroke="#5B2A10" stroke-width="2"/>
+    <text x="180" y="532" fill="#E6C7B8" font-family="monospace" font-size="19">· Executive Keynote Slot</text>
+    <text x="180" y="578" fill="#E6C7B8" font-family="monospace" font-size="19">· Flagship Brand Presence</text>
+    <text x="180" y="624" fill="#E6C7B8" font-family="monospace" font-size="19">· Custom Activation Zone</text>
+    <text x="180" y="670" fill="#E6C7B8" font-family="monospace" font-size="19">· Post-Event Impact Deck</text>
+
+    <rect x="610" y="260" width="380" height="560" fill="#1D0E06" fill-opacity="0.88" stroke="#8C421C" stroke-width="1.5"/>
+    <text x="650" y="330" fill="#F4682B" font-family="monospace" font-size="20" letter-spacing="3">TIER 02 / GOLD</text>
+    <text x="650" y="408" fill="#FFFFFF" font-family="sans-serif" font-size="60" font-weight="800">STRATEGIC</text>
+    <line x1="650" y1="452" x2="950" y2="452" stroke="#5B2A10" stroke-width="1.5"/>
+    <text x="650" y="512" fill="#D4B09F" font-family="monospace" font-size="19">· Stage &amp; Digital Visibility</text>
+    <text x="650" y="558" fill="#D4B09F" font-family="monospace" font-size="19">· Partner Showcase Booth</text>
+    <text x="650" y="604" fill="#D4B09F" font-family="monospace" font-size="19">· Co-Branded Media Assets</text>
+
+    <rect x="1080" y="340" width="380" height="480" fill="#211007" fill-opacity="0.88" stroke="#6E3315" stroke-width="1.5"/>
+    <text x="1120" y="410" fill="#F4682B" font-family="monospace" font-size="20" letter-spacing="3">TIER 03 / IN-KIND</text>
+    <text x="1120" y="488" fill="#FFFFFF" font-family="sans-serif" font-size="56" font-weight="800">ASSOCIATE</text>
+    <line x1="1120" y1="532" x2="1420" y2="532" stroke="#5B2A10" stroke-width="1.5"/>
+    <text x="1120" y="592" fill="#C49D8B" font-family="monospace" font-size="19">· Product / Logistics Supply</text>
+    <text x="1120" y="638" fill="#C49D8B" font-family="monospace" font-size="19">· Event Program Credit</text>
+    <text x="1120" y="684" fill="#C49D8B" font-family="monospace" font-size="19">· Community Access</text>
+  </g>
+  <!-- Bottom bar -->
+  <text x="140" y="906" fill="#F4682B" font-family="monospace" font-size="18" letter-spacing="4">SPONSORSHIP ARCHITECTURE &amp; DELIVERABLE MATRIX</text>
+  <text x="1460" y="906" fill="#9E6E54" font-family="monospace" font-size="18" text-anchor="end">PLATE 01</text>
+</svg>

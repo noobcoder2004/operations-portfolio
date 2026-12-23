@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#1A0B03"/>
+  <rect x="96" y="96" width="1408" height="808" fill="#220F04" stroke="#6B3014" stroke-width="2"/>
+  <text x="144" y="176" fill="#F4682B" font-family="monospace" font-size="22" letter-spacing="4">ON-GROUND COORDINATION BRIEF</text>
+  <line x1="144" y1="210" x2="1456" y2="210" stroke="#F4682B" stroke-width="1.5" stroke-opacity="0.5"/>
+  <g font-family="monospace" font-size="22">
+    <text x="144" y="310" fill="#F4682B">ATTENDANCE</text><text x="520" y="310" fill="#FFFFFF">3,000+ students and farmers</text>
+    <line x1="144" y1="354" x2="1456" y2="354" stroke="#3D1C0B" stroke-width="1"/>
+    <text x="144" y="426" fill="#F4682B">COORDINATION</text><text x="520" y="426" fill="#FFFFFF">Internal teams &amp; volunteer alignment</text>
+    <line x1="144" y1="470" x2="1456" y2="470" stroke="#3D1C0B" stroke-width="1"/>
+    <text x="144" y="542" fill="#F4682B">FLOW CONTROL</text><text x="520" y="542" fill="#FFFFFF">Crowd movement &amp; participant assistance</text>
+    <line x1="144" y1="586" x2="1456" y2="586" stroke="#3D1C0B" stroke-width="1"/>
+    <text x="144" y="658" fill="#F4682B">LIVE RESPONSE</text><text x="520" y="658" fill="#FFFFFF">Logistics &amp; real-time requirements</text>
+  </g>
+  <rect x="144" y="742" width="1312" height="92" fill="#140802" stroke="#F4682B" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="800" y="796" fill="#E5B9A4" font-family="monospace" font-size="18" text-anchor="middle" letter-spacing="3">[EVENT PHOTO PLACEHOLDER 02 — REPLACE IN portfolioData.ts]</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#261309"/>
+  <g stroke="#442412" stroke-width="1">
+    <path d="M160 0v1000M320 0v1000M480 0v1000M640 0v1000M800 0v1000M960 0v1000M1120 0v1000M1280 0v1000M1440 0v1000"/>
+    <path d="M0 160h1600M0 320h1600M0 480h1600M0 640h1600M0 800h1600"/>
+  </g>
+  <rect x="96" y="96" width="1408" height="808" stroke="#FE5B02" stroke-width="2" stroke-opacity="0.6"/>
+  <text x="144" y="164" fill="#FE5B02" font-family="monospace" font-size="22" letter-spacing="4">ADDITIONAL WORK — PERSONAL INSTAGRAM</text>
+  <text x="1456" y="164" fill="#E8C2AD" font-family="monospace" font-size="18" text-anchor="end">ONGOING</text>
+  <text x="144" y="388" fill="#FFFFFF" font-family="sans-serif" font-size="112" font-weight="800" letter-spacing="-3">CONTENT</text>
+  <text x="144" y="502" fill="#FE5B02" font-family="sans-serif" font-size="112" font-weight="800" letter-spacing="-3">CREATOR</text>
+  <line x1="144" y1="556" x2="1456" y2="556" stroke="#FE5B02" stroke-width="2"/>
+  <text x="144" y="632" fill="#F2DDD1" font-family="monospace" font-size="22">Original social media posts &amp; videos · Organic reach</text>
+  <text x="144" y="682" fill="#C99F88" font-family="monospace" font-size="20">Creative Storytelling · Digital Communication</text>
+  <rect x="144" y="756" width="540" height="68" fill="#170B05" stroke="#FE5B02" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="414" y="798" fill="#E8C2AD" font-family="monospace" font-size="17" text-anchor="middle" letter-spacing="2">[MEDIA PLACEHOLDER 01]</text>
+</svg>

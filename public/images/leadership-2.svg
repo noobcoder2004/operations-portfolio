@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <rect width="1600" height="1000" fill="#E8ECF2"/>
+  <rect x="96" y="88" width="1408" height="824" fill="#FFFFFF" stroke="#071D42" stroke-width="2"/>
+  <rect x="96" y="88" width="1408" height="92" fill="#071D42"/>
+  <text x="148" y="144" fill="#BDC8DE" font-family="monospace" font-size="22" letter-spacing="3">TEAM OWNERSHIP / RACI MATRIX</text>
+  <text x="1452" y="144" fill="#FFFFFF" font-family="monospace" font-size="18" text-anchor="end">PLATE 02</text>
+  <!-- Matrix headers -->
+  <g font-family="monospace" font-size="18" font-weight="700" fill="#071D42">
+    <text x="148" y="256">WORKSTREAM</text>
+    <text x="640" y="256" text-anchor="middle">LEAD</text>
+    <text x="860" y="256" text-anchor="middle">OPS</text>
+    <text x="1080" y="256" text-anchor="middle">COMMS</text>
+    <text x="1300" y="256" text-anchor="middle">VOLUNTEERS</text>
+  </g>
+  <line x1="148" y1="284" x2="1452" y2="284" stroke="#071D42" stroke-width="2"/>
+  <!-- Rows -->
+  <g font-family="monospace" font-size="19">
+    <text x="148" y="364" fill="#071D42">01  Briefing &amp; Kickoff</text>
+    <rect x="596" y="334" width="88" height="44" fill="#071D42"/><text x="640" y="363" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="816" y="334" width="88" height="44" fill="#BDC8DE"/><text x="860" y="363" fill="#071D42" text-anchor="middle">R</text>
+    <rect x="1036" y="334" width="88" height="44" fill="#E8ECF2"/><text x="1080" y="363" fill="#071D42" text-anchor="middle">C</text>
+    <rect x="1256" y="334" width="88" height="44" fill="#F4F6F9"/><text x="1300" y="363" fill="#52627A" text-anchor="middle">I</text>
+
+    <line x1="148" y1="406" x2="1452" y2="406" stroke="#D1D9E4" stroke-width="1"/>
+    <text x="148" y="470" fill="#071D42">02  Resource Scheduling</text>
+    <rect x="596" y="440" width="88" height="44" fill="#E8ECF2"/><text x="640" y="469" fill="#071D42" text-anchor="middle">C</text>
+    <rect x="816" y="440" width="88" height="44" fill="#071D42"/><text x="860" y="469" fill="#FFFFFF" text-anchor="middle">A/R</text>
+    <rect x="1036" y="440" width="88" height="44" fill="#F4F6F9"/><text x="1080" y="469" fill="#52627A" text-anchor="middle">I</text>
+    <rect x="1256" y="440" width="88" height="44" fill="#BDC8DE"/><text x="1300" y="469" fill="#071D42" text-anchor="middle">R</text>
+
+    <line x1="148" y1="512" x2="1452" y2="512" stroke="#D1D9E4" stroke-width="1"/>
+    <text x="148" y="576" fill="#071D42">03  Stakeholder Updates</text>
+    <rect x="596" y="546" width="88" height="44" fill="#071D42"/><text x="640" y="575" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="816" y="546" width="88" height="44" fill="#E8ECF2"/><text x="860" y="575" fill="#071D42" text-anchor="middle">C</text>
+    <rect x="1036" y="546" width="88" height="44" fill="#BDC8DE"/><text x="1080" y="575" fill="#071D42" text-anchor="middle">R</text>
+    <rect x="1256" y="546" width="88" height="44" fill="#F4F6F9"/><text x="1300" y="575" fill="#52627A" text-anchor="middle">I</text>
+
+    <line x1="148" y1="618" x2="1452" y2="618" stroke="#D1D9E4" stroke-width="1"/>
+    <text x="148" y="682" fill="#071D42">04  Live Escalations</text>
+    <rect x="596" y="652" width="88" height="44" fill="#071D42"/><text x="640" y="681" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="816" y="652" width="88" height="44" fill="#071D42"/><text x="860" y="681" fill="#FFFFFF" text-anchor="middle">R</text>
+    <rect x="1036" y="652" width="88" height="44" fill="#BDC8DE"/><text x="1080" y="681" fill="#071D42" text-anchor="middle">C</text>
+    <rect x="1256" y="652" width="88" height="44" fill="#E8ECF2"/><text x="1300" y="681" fill="#071D42" text-anchor="middle">I</text>
+
+    <line x1="148" y1="724" x2="1452" y2="724" stroke="#D1D9E4" stroke-width="1"/>
+    <text x="148" y="788" fill="#071D42">05  Debrief &amp; Closeout</text>
+    <rect x="596" y="758" width="88" height="44" fill="#071D42"/><text x="640" y="787" fill="#FFFFFF" text-anchor="middle">A</text>
+    <rect x="816" y="758" width="88" height="44" fill="#BDC8DE"/><text x="860" y="787" fill="#071D42" text-anchor="middle">R</text>
+    <rect x="1036" y="758" width="88" height="44" fill="#E8ECF2"/><text x="1080" y="787" fill="#071D42" text-anchor="middle">C</text>
+    <rect x="1256" y="758" width="88" height="44" fill="#BDC8DE"/><text x="1300" y="787" fill="#071D42" text-anchor="middle">C</text>
+  </g>
+</svg>
