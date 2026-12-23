@@ -32,6 +32,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   const touchStartXRef = useRef<number | null>(null);
   const collageRefs = useRef<(HTMLDivElement | null)[]>([]);
   const titleLineRefs = useRef<(HTMLSpanElement | null)[]>([]);
+  const bgVideoRef = useRef<HTMLVideoElement | null>(null);
   const ctaRef = useRef<HTMLDivElement | null>(null);
   const clientTextRef = useRef<HTMLDivElement | null>(null);
   const typeTextRef = useRef<HTMLDivElement | null>(null);
@@ -175,6 +176,23 @@ export const HomePage: React.FC<HomePageProps> = ({
     mq.addListener(onChange);
     return () => mq.removeListener(onChange);
   }, []);
+
+  // Ensure silent autoplay starts once without restarting on slide changes
+  useEffect(() => {
+    if (prefersReducedMotion || bgFailed) return;
+    const video = bgVideoRef.current;
+    if (!video) return;
+    video.muted = true;
+    video.defaultMuted = true;
+    if (video.paused) {
+      const p = video.play();
+      if (p !== undefined) {
+        p.catch(() => {
+          // Autoplay blocked by browser policy — static poster stays visible
+        });
+      }
+    }
+  }, [prefersReducedMotion, bgFailed]);
 
   // Subtle ambient image alternation inside the floating preview cards (like ref_vd.mp4 00:00–00:06)
   useEffect(() => {
@@ -331,19 +349,30 @@ export const HomePage: React.FC<HomePageProps> = ({
       onTouchEnd={handleTouchEnd}
       aria-label="Project Showcase"
     >
-      {/* Single Shared Continuous Animated GIF Background Layer (static fallback on error or reduced motion) */}
+      {/* Single Shared Seamless H.264 MP4 Background Layer (static fallback on error or reduced motion) */}
       <div className="page-index__bg" aria-hidden="true">
-        <img
-          src={
-            prefersReducedMotion || bgFailed
-              ? MEDIA_CONFIG.background.fallback
-              : MEDIA_CONFIG.background.gif
-          }
-          alt=""
-          className="page-index__bg-media"
-          decoding="async"
-          onError={() => setBgFailed(true)}
-        />
+        {prefersReducedMotion || bgFailed ? (
+          <img
+            src={MEDIA_CONFIG.background.fallback}
+            alt=""
+            className="page-index__bg-media"
+            decoding="async"
+          />
+        ) : (
+          <video
+            ref={bgVideoRef}
+            className="page-index__bg-media"
+            src={MEDIA_CONFIG.background.video}
+            poster={MEDIA_CONFIG.background.fallback}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            disablePictureInPicture
+            onError={() => setBgFailed(true)}
+          />
+        )}
         <div className="page-index__bg-overlay" />
       </div>
 

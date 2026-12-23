@@ -18,11 +18,11 @@ export interface MediaAsset {
 }
 
 export const MEDIA_CONFIG = {
-  /** Shared Homepage animated GIF background & About looping gradient video */
+  /** Shared seamless H.264 faststart MP4 background (0.84 MB, converted from 60.12 MB background.gif) */
   background: {
-    gif: '/media/background.gif',
+    video: '/media-web/bg/background.mp4',
     fallback: '/media-web/bg/background-gif-fallback.jpg',
-    aboutVideo: '/media-web/bg/about-gradient.mp4',
+    aboutVideoSeamless: '/media-web/bg/about-gradient-seamless.mp4',
   },
 
   /** Personal portrait from public/media/Personel/WhatsApp Image 2026-12-18 at 2.37.36 AM.jpeg */
